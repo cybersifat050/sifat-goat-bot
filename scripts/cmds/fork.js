@@ -52,46 +52,40 @@ module.exports = {
     if (currentDesign === 0) {
       card = `〔 👑  𝗚𝗢𝗔𝗧 𝗕𝗢𝗧 𝗩𝟱 👑 〕
 │ 👤 𝗕𝗼𝘁: 𝗚𝗢𝗔𝗧 𝗕𝗢𝗧 𝗩𝟱
-│ 🔰 𝗣𝗥𝗘𝗙𝗜𝗫 ➜ { , }
+│ 🔰 𝗣𝗥𝗘𝗙𝗜𝗫 ➜ { - }
 │ 📊 𝗖𝗢𝗠𝗠𝗔𝗡𝗗𝗦 ➜ 𝟔𝟎𝟗𝟔
-│ 📱 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣:
-│ 📞 +𝟴𝟴𝟬𝟭𝟳𝟴𝟵𝟭𝟯𝟴𝟭𝟱𝟳
 ├─────────────────
 │ ⏱️ UPTIME: ${hours}h ${minutes}m
 │ 👥 USERS: ${threadInfo.participantIDs.length} Members
 │ 📡 PING: ${ping}ms
 ├─────────────────
-│ 🔗 𝗚𝗜𝗧𝗛𝗨𝗕 : https://github.com/badolvaiO07/BADOL-BOT-V5`;
+│ 🔗 𝗚𝗜𝗧𝗛𝗨𝗕 : https://github.com/cybersifat050/sifat-goat-bot`;
     } 
     
     else if (currentDesign === 1) {
       card = `📡 𝗠𝗔𝗧𝗥𝗜𝗫 𝗦𝗬𝗦𝗧𝗘𝗠 🔰
 ━━━━━━━━━━━━━━━━━━
 ⚡ 𝗖𝗢𝗥𝗘 ➜  𝗚𝗢𝗔𝗧 𝗕𝗢𝗧 𝗩𝟱
-👤 𝗗𝗘𝗩 ➜ 👑-𝐒𝐈𝐘𝐀𝐌-👑
+👤 𝗗𝗘𝗩 ➜ 𝐒𝐈𝐅𝐀𝐓
 📊 𝗖𝗢𝗠𝗠𝗔𝗡𝗗𝗦 ➜ 𝟔𝟎𝟗𝟔
-🔰 𝗣𝗥𝗘𝗙𝗜𝗫 ➜ { , }
-📱 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣:
-📞 +𝟴𝟴𝟬𝟭𝟳𝟴𝟵𝟭𝟯𝟴𝟭𝟱𝟳
+🔰 𝗣𝗥𝗘𝗙𝗜𝗫 ➜ { - }
 ⏱️ 𝗟𝗜𝗩𝗘 ➜ ${hours}h ${minutes}m | 📡 ${ping}ms
 👥 𝗥𝗢𝗢𝗠 ➜ ${threadInfo.participantIDs.length} Active Users
 ━━━━━━━━━━━━━━━━━━
 📥 𝗚𝗜𝗧𝗛𝗨𝗕 𝗥𝗘𝗣𝗢𝗦𝗜𝗧𝗢𝗥𝗬
-🔗 𝗚𝗜𝗧𝗛𝗨𝗕 : https://github.com/badolvai0O7/BADOL-BOT-V5`;
+🔗 𝗚𝗜𝗧𝗛𝗨𝗕 : https://github.com/cybersifat050/sifat-goat-bot`;
     } 
     
     else if (currentDesign === 2) {
       card = `💠𝖯𝖱𝖤𝖬𝖨𝖴𝖬 𝖥𝖮𝖱𝖪🔰
 ──────────────────
-» 👑 𝗢𝘄𝗻𝗲𝗿: 👑-𝗦𝗜𝗬𝗔𝗠-👑
+» 👑 𝗢𝘄𝗻𝗲𝗿: 𝐒𝐈𝐅𝐀𝐓
 » 🤖 𝗕𝗼𝘁: 𝗚𝗢𝗔𝗧 𝗕𝗢𝗧 𝗩𝟱
-» 🔰 𝗣𝗥𝗘𝗙𝗜𝗫 ➜ { , }
+» 🔰 𝗣𝗥𝗘𝗙𝗜𝗫 ➜ { - }
 » 📊 𝗖𝗢𝗠𝗠𝗔𝗡𝗗𝗦 ➜ 𝟔𝟎𝟗𝟔
-» 📱 𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣 ➜ 
-» 📞 +𝟴𝟴𝟬𝟭𝟳𝟴𝟵𝟭𝟯𝟴𝟭𝟱𝟳
 » 📊 𝗦𝗧𝗔𝗧𝗦 ➜ ${hours}𝗵 ${minutes}𝗺 │ ${ping}𝗺𝘀 │ ${threadInfo.participantIDs.length} 𝗠𝗘𝗠𝗕𝗘𝗥𝗦
 ──────────────────
-»🔗 𝗚𝗜𝗧𝗛𝗨𝗕 : https://github.com/badolvai0O7/BADOL-BOT-V5`;
+»🔗 𝗚𝗜𝗧𝗛𝗨𝗕 : https://github.com/cybersifat050/sifat-goat-bot`;
     }
 
     await message.reply(card);
